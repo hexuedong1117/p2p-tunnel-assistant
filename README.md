@@ -46,7 +46,7 @@ Windows 端的 frp 隧道管理器，用来在外网访问家里的 NAS、远程
 
 ## 安装
 
-仓库的 `dist/` 提供两种方式：
+仓库的 `dist/` 提供三种方式：
 
 - `P2P-Tunnel-Assistant-Setup-v2.3.5.exe`：带安装界面，安装位置可改。
 - `P2P-Tunnel-Assistant-v2.3.5-portable.zip`：绿色版压缩包，解压后运行 `P2PTunnel.exe`。
